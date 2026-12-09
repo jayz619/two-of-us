@@ -13,29 +13,33 @@
 </head>
 <body>
 <h1>Privacy Policy</h1>
-<p class="muted">Last updated: 6 December 2026.</p>
+<p class="muted">Last updated: 9 December 2026.</p>
 
 <p>Two of Us is a private space for two people. This policy explains what we keep, why, and the
 choices you have. "We" means Aurel Interactive, the developer of Two of Us.</p>
 
 <h2>What you give us</h2>
 <ul>
-  <li><b>Your account:</b> your email address, or the Google account you sign in with.</li>
+  <li><b>Your account:</b> your email address, or the Google or Apple account you sign in with (Apple may give us a
+  private relay address instead of your own).</li>
   <li><b>Your profile:</b> the name, character or photo you choose, and your time zone.</li>
   <li><b>What you add to your space:</b> photos, videos, stories and comments on them, messages, voice notes, letters,
   notes, lists, plans, memories, places, expenses, savings goals, wishlists, games, drawings, songs, watchlists and your pet.</li>
   <li><b>Personal notes:</b> these are stored against your account and are not shared with your partner.</li>
 </ul>
-<p>When we check your age for 18+ games, we check the date you enter and keep only the result. We do not
-store your date of birth.</p>
+<p><b>Your age:</b> Two of Us is for people 18 and over, so when you sign up we ask your date of birth, check it and
+keep only the answer (whether you're 18 or over, and the day we checked), never the date itself. Where the law asks the
+app stores to share an age range (some US states), we also ask Google Play or the App Store for yours; we use it only to
+check you're an adult, don't keep it, and never send it to anyone else. If either says you're under 18, the account
+can't be used, and you can delete it.</p>
 
 <h2>Things you choose to use</h2>
 <ul>
-  <li><b>Date ideas near you:</b> only when you ask, the app reads your phone's rough location, to about a
-  kilometre or mile. We round it further before looking up places nearby, and don't keep it with your account.
+  <li><b>Date ideas near you:</b> only when you ask, the app reads your phone's rough location and rounds it to about
+  two kilometres before looking up places nearby. We don't keep it with your account.
   Your phone remembers that rough area so suggestions can lean towards it.</li>
-  <li><b>How far apart you are:</b> if you share your spot on the distance screen, your rough location (to about a
-  kilometre) and the name of that area are saved in your shared space so your partner can see them. Sharing again
+  <li><b>How far apart you are:</b> if you share your spot on the distance screen, your rough location (to about two
+  kilometres) and the name of that area are saved in your shared space so your partner can see them. Sharing again
   replaces it, and it goes when the space is deleted.</li>
   <li><b>Links you share into the app:</b> we fetch the link's public preview (title, caption and picture) to
   work out what it is. If you allow it (we ask the first time, and you can change it in Privacy), the preview and any
@@ -46,8 +50,8 @@ store your date of birth.</p>
   to Anthropic with what helps it suggest well: your budget, the conversation so far, your first name and the sizes,
   likes and wishlist you've added, how long you've been together, whether you live apart, your next big day and which
   country's Amazon you shop on. Your
-  partner's sizes, likes and wishlist go too only if your partner has allowed Gift ideas as well; in the same way,
-  allowing it lets your own go with your partner's requests. Anthropic doesn't use it to train its models. If you don't allow it, ideas come from our own list and nothing is sent. The
+  partner's sizes, likes and wishlist go too, unless your partner has turned Gift ideas off; in the same way, your
+  own go with your partner's requests unless you turn it off (Privacy, in the app). Anthropic doesn't use it to train its models. If you don't allow it, ideas come from our own list and nothing is sent. The
   conversation itself is kept only on your phone, and gifts you save are visible only to you.</li>
   <li><b>Shopping links:</b> ideas open a search on your country's Amazon (amazon.in in India), worked out on your
   phone from its time zone. Where we have an Amazon Associates account for that country, the link carries our tag, so
@@ -56,8 +60,8 @@ store your date of birth.</p>
   or OpenStreetMap's Photon search to find matches. Other suggestions come from your own phone.</li>
   <li><b>Calls:</b> voice and video calls go directly between your two phones, encrypted, and are not recorded or
   kept. To find each other, the phones swap connection details through our service, and a connection server run
-  by Cloudflare sees your IP address; if a direct route isn't possible, the call passes through Cloudflare's relay,
-  still encrypted so Cloudflare can't listen in.</li>
+  by Cloudflare sees your IP address. Calls are never relayed through anyone else's servers: if your two networks
+  won't connect directly, the app tells you what to try.</li>
   <li><b>Subscription:</b> if you subscribe, Google Play or the App Store takes the payment; we never see your card. RevenueCat, which
   checks subscriptions for us, receives your account's ID and your purchase details (which plan, when it started and
   renews). Your shared space notes that your subscription covers your partner too.</li>
@@ -109,8 +113,14 @@ lock. Turning it off changes nothing else in the app.</p>
   yes in Profile.</li>
   <li><b>Searches:</b> how many results a song or film search found. The words you typed are kept on our own server,
   with numbers, emails and links taken out, to learn which songs and films people look for.</li>
-  <li><b>Amazon visits by country:</b> our server counts how often each country's Amazon is opened from the app, by
-  the store and your country, with nothing else about you, to learn where shopping is used.</li>
+  <li><b>Amazon visits by country:</b> when you open a shopping idea on Amazon, the app tells our server which Amazon
+  store opened, your country (worked out from your phone's time zone) and whether the link carried our Amazon
+  Associates tag. The server adds one to that month's totals; nothing else is kept with them (no account, no IP
+  address, no time finer than the month). We use the totals to decide which countries' Amazon programmes to join
+  (Amazon pays us a commission on some purchases) and which stores to support. In the EEA, the UK and Switzerland
+  this is counted only if you said yes to measuring; elsewhere it's on unless you turn measuring off, which is how you
+  object. Like any request to our servers, it's briefly kept in our hosting provider's request logs (IP address and
+  time), which are deleted after a set time.</li>
   <li><b>Couple statistics:</b> each night our server counts, for each couple, how many messages, photos, letters,
   answers and other things each of you added that day and how quickly you replied to each other, without reading
   what any of them say.</li>
@@ -151,8 +161,6 @@ we would only access it to keep the service running or where the law requires it
   YouTube Data API; nothing about you is sent to YouTube for that. Your phone works out which country you're each in
   from your time zones (yours, and your partner's, which your shared space already holds), then fetches those
   countries' trending lists from our server and leaves out videos that won't play where either of you is.</li>
-  <li><b>The Internet Archive</b> supplies the public-domain films. It receives your IP address and its own
-  terms apply.</li>
   <li><b>Anthropic</b> reads the preview of links you share into the app, to sort them, and suggests gift ideas
   when you ask in Shopping.</li>
   <li><b>Amazon</b> receives your visit when you open a shopping link, which carries our Associates tag where we
@@ -160,7 +168,7 @@ we would only access it to keep the service running or where the law requires it
   <li><b>Google Play and the App Store</b> handle subscription payments, and <b>RevenueCat</b> keeps track of them for us.</li>
   <li><b>Google Analytics for Firebase, Crashlytics, Performance Monitoring, Remote Config and BigQuery</b> measure how
   the app is used (see "How we measure the app").</li>
-  <li><b>Cloudflare</b> helps the two phones connect for a call, and relays it when they can't connect directly.</li>
+  <li><b>Cloudflare</b> helps the two phones find each other for a call (it sees your IP address, not the call).</li>
   <li><b>Apple (iTunes Search) and komoot (Photon, using OpenStreetMap data)</b> answer searches for songs,
   films and places while you type, and for places near you.</li>
 </ul>
