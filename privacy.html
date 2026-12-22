@@ -13,7 +13,7 @@
 </head>
 <body>
 <h1>Privacy Policy</h1>
-<p class="muted">Last updated: 9 December 2026.</p>
+<p class="muted">Last updated: 23 December 2026.</p>
 
 <p>Two of Us is a private space for two people. This policy explains what we keep, why, and the
 choices you have. "We" means Aurel Interactive, the developer of Two of Us.</p>
@@ -96,7 +96,8 @@ lock. Turning it off changes nothing else in the app.</p>
 <p>What's included:</p>
 <ul>
   <li><b>How you use the app:</b> which screens and features you open and for how long, how far you scroll, which
-  buttons you tap (never what's written on them), what goes wrong, and how quickly screens load.</li>
+  buttons you tap (never what's written on them), on some pages where on the screen you tap, what goes wrong, and how
+  quickly screens load.</li>
   <li><b>What you do, as kinds and counts:</b> for example "sent a short message", "shared a photo", "finished a game
   of chess and won", "started a film in Watch together" (which film or public video), "opened a notification", and
   the shops you go to from the app (only the shop's name). Never the words, pictures or places themselves.</li>
@@ -126,13 +127,27 @@ lock. Turning it off changes nothing else in the app.</p>
   what any of them say.</li>
 </ul>
 <p>We never send your name, email, phone number, your partner's name, your messages, letters, captions, photos,
-answers, gift questions, places, money amounts or anything from the spicy games to Google Analytics, and what you
+answers, gift questions, places, money amounts or anything from the spicy games to Google Analytics or PostHog, and what you
 share in your space isn't used to show you advertising.</p>
 <p>This uses <b>Google Analytics for Firebase</b>, <b>Firebase Crashlytics</b> (crash reports), <b>Firebase
 Performance Monitoring</b> and <b>Firebase Remote Config</b> (to switch features on and test changes), with copies in
 Google <b>BigQuery</b> in the United States. Google acts as our service provider.</p>
+<p>Versions of the app after 0.12.100 also use <b>PostHog</b>, which measures the app for us on servers in the United
+States. It gets the same kinds of things as Google Analytics, but not your advertising ID:</p>
+<ul>
+  <li><b>What you do in the app</b> goes with your account's ID (or a random ID until you have an account), an ID for the
+  two of you, and your country, worked out from your phone's time zone.</li>
+  <li><b>Where on the screen you tap</b> goes separately, with a random ID that changes each time the app starts, so it
+  doesn't lead back to you.</li>
+  <li><b>Errors in the app</b> go with the error's own words, with email addresses and links taken out, and where in the
+  app it happened.</li>
+</ul>
+<p>PostHog doesn't record your screen, it's set to throw away your IP address, and we don't use it for advertising. The
+same question and the same switch in Profile cover it. With measuring off, nothing about how you use the app goes to
+PostHog. Errors still do outside the EEA, the UK and Switzerland, as crash reports do, but without your account's ID.</p>
 <p><b>How long it's kept:</b> Google Analytics' own reports keep detailed data for 14 months, Crashlytics keeps crash
-reports for 90 days and Performance Monitoring keeps its data for about 60 days. Our own copy in BigQuery (analytics,
+reports for 90 days and Performance Monitoring keeps its data for about 60 days. PostHog keeps what it gets for a year
+(where you tapped, for 90 days), and can take about two months more to clear it. Our own copy in BigQuery (analytics,
 crash and performance data, searches and couple statistics) is kept for 26 months. After that only an anonymised
 version is kept, for long-term research: every ID is removed, it can't be traced to you or your partner, and only
 searches that several people made are kept. Where we ask, each answer you give (and each change in Profile) is kept as
@@ -168,6 +183,7 @@ we would only access it to keep the service running or where the law requires it
   <li><b>Google Play and the App Store</b> handle subscription payments, and <b>RevenueCat</b> keeps track of them for us.</li>
   <li><b>Google Analytics for Firebase, Crashlytics, Performance Monitoring, Remote Config and BigQuery</b> measure how
   the app is used (see "How we measure the app").</li>
+  <li><b>PostHog</b> does too, in versions of the app after 0.12.100.</li>
   <li><b>Cloudflare</b> helps the two phones find each other for a call (it sees your IP address, not the call).</li>
   <li><b>Apple (iTunes Search) and komoot (Photon, using OpenStreetMap data)</b> answer searches for songs,
   films and places while you type, and for places near you.</li>
@@ -181,7 +197,10 @@ we would only access it to keep the service running or where the law requires it
   is left in a space, it's deleted along with its photos.</li>
   <li><b>Your analytics:</b> deleting your account also asks Google Analytics to delete what it holds about you, and
   removes your rows from our own copies within a week. The anonymised research copy has nothing in it that leads back
-  to you, so there's nothing of yours to remove from it.</li>
+  to you, so there's nothing of yours to remove from it.
+  In versions that use PostHog, we ask PostHog to delete what it holds about you too. Clearing all of it there, including
+  backups, can take a few weeks. Where you tapped, and errors sent while measuring is off, have no ID that leads to you,
+  so they can't be found and deleted for one person.</li>
   <li>You can also ask us to delete your data at <a href="mailto:jason.crasto7@gmail.com">jason.crasto7@gmail.com</a>.</li>
 </ul>
 
